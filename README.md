@@ -1,4 +1,5 @@
 <div align="center">
+<img width="2000" height="400" alt="onyx-code-figma (1)" src="https://github.com/user-attachments/assets/eb2e95bc-e21c-4c80-a2bd-bde55f884131" />
 
 # ONYX-CODE-FIGMA
 

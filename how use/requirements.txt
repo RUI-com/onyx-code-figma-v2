@@ -1,0 +1,14 @@
+transformers>=5.5.0
+torch
+torchvision
+bitsandbytes>=0.46.1
+accelerate
+kagglehub
+gradio
+flask
+gunicorn
+numpy
+ipython
+fastapi
+uvicorn
+Pillow

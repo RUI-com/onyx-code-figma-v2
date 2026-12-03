@@ -140,6 +140,7 @@ onyx-code-figma/
 ├── LICENSE
 ├── assets/            # screenshots used in this README
 └── paper/             # technical research paper (PDF and DOCX)
+└── how use/
 ```
 
 ## Citation
